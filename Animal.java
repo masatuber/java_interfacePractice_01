@@ -1,3 +1,3 @@
-public class Animal {
-  
+public interface Animal {
+  void speak();
 }
